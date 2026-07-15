@@ -1,8 +1,8 @@
-const UUID="06b65903-406d-4a41-8463-6fd5c0ee7798";
-const WP="123456";
-const SUB_PWD="123456";
-let PIP="Pro"+"xyIP.US."+"cm"+"liussss.net";
-let SUB="https://owo.o00o.ooo/";
+const UUID="e258977b-e413-4718-a3af-02d75492c349";
+const WP="Xmm0125..";
+const SUB_PWD="aniu";
+let PIP="Pro"+"xyIP.JP."+"cm"+"liussss.net";
+let SUB="https://sub.63-884.workers.dev/auto";
 const PC="https://kaic.hidns.co/";
 let SUBAPI="https://sub"+"api."+"cm"+"liussss.net";
 let SUBINI="https://raw.githubusercontent.com/cm"+"liu/"+"ACL"+"4SSR/main/Cl"+"ash/config/"+"ACL"+"4SSR_Online_Full_MultiMode.ini";
