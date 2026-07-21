@@ -1,7 +1,7 @@
 const UUID="e258977b-e413-4718-a3af-02d75492c349";
 const WP="Xmm0125..";
 const SUB_PWD="aniu";
-let PIP="Pro"+"xyIP.JP."+"cm"+"liussss.net";
+let PIP="j"+"p."+"xmm."+"asia";
 let SUB="https://sub.a-niu.cc.cd/auto";
 const PC="https://kaic.hidns.co/";
 let SUBAPI="https://sub"+"api."+"cm"+"liussss.net";
